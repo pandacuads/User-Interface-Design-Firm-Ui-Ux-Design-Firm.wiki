@@ -1,0 +1,17 @@
+<ul>
+  <li><a href="https://wholsale9.com/blog/app-cost-calculator" target="_blank">App Cost Calculator</a></li>
+  <li><a href="https://wholsale9.com/blog/ppc-budget-calculator-for-beginners-google--bing-ads-us-uk-ca-au--starter-ad-spend" target="_blank">PPC Budget Calculator for Beginners - Google & Bing Ads (US/UK/CA/AU) - Starter Ad Spend</a></li>
+  <li><a href="https://wholsale9.com/blog/ppc-scaling-cost-calculator-grow-google--bing-ad-spend-us-eu-au-sg--advanced-budgets" target="_blank">PPC Scaling Cost Calculator - Grow Google & Bing Ad Spend (US/EU/AU/SG) - Advanced Budgets</a></li>
+  <li><a href="https://wholsale9.com/blog/google-vs-bing-ads-cost-calculator-compare-ppc-platforms-us-uk-de-ca--budget-allocation" target="_blank">Google vs Bing Ads Cost Calculator - Compare PPC Platforms (US/UK/DE/CA) - Budget Allocation</a></li>
+  <li><a href="https://wholsale9.com/blog/e-commerce-ppc-cost-calculator-google--bing-shopping-ads-us-au-uk-jp--retail-spend" target="_blank">E-commerce PPC Cost Calculator - Google & Bing Shopping Ads (US/AU/UK/JP) - Retail Spend</a></li>
+  <li><a href="https://wholsale9.com/blog/lead-gen-ppc-cost-calculator-google--bing-ads-for-b2bservices-us-uk-ca-de--cpl-focus" target="_blank">Lead Gen PPC Cost Calculator - Google & Bing Ads for B2B Services (US/UK/CA/DE) - CPL Focus</a></li>
+  <li><a href="https://wholsale9.com/blog/international-ppc-cost-calculator-google--bing-ads-global-us-eu-jp-au--multi-market" target="_blank">International PPC Cost Calculator - Google & Bing Ads Global (US/EU/JP/AU) - Multi-Market</a></li>
+  <li><a href="https://wholsale9.com/blog/seasonal-ppc-ad-cost-calculator-google--bing-trends-us-uk-ca-fr--peak-time-budget" target="_blank">Seasonal PPC Ad Cost Calculator - Google & Bing Trends (US/UK/CA/FR) - Peak Time Budget</a></li>
+  <li><a href="https://wholsale9.com/blog/local-facebook--instagram-ads-cost-calculator-smb-budgets-us-uk-ca-de--geo-targeting" target="_blank">Local Facebook & Instagram Ads Cost Calculator - SMB Budgets (US/UK/CA/DE) - Geo-Targeting</a></li>
+  <li><a href="https://wholsale9.com/blog/meta-ads-audience-targeting-cost-calculator-facebook--ig-segments-us-eu-au-sg--precision" target="_blank">Meta Ads Audience Targeting Cost Calculator - Facebook & IG Segments (US/EU/AU/SG) - Precision</a></li>
+  <li><a href="https://wholsale9.com/blog/meta-ad-creative--format-cost-impact-calculator-us-uk-ca-jp--fb--ig-performance-tool" target="_blank">Meta Ad Creative & Format Cost Impact Calculator (US/UK/CA/JP) - FB & IG Performance Tool</a></li>
+  <li><a href="https://wholsale9.com/blog/meta-ads-objective-cost-comparison-calculator-us-uk-au-de--fb--ig-campaign-goals-tool" target="_blank">Meta Ads Objective Cost Comparison Calculator (US/UK/AU/DE) - FB & IG Campaign Goals Tool</a></li>
+  <li><a href="https://wholsale9.com/blog/scaling-meta-ads-cost-calculator-grow-fb--ig-campaign-spend-us-ca-uk-au--high-volume" target="_blank">Scaling Meta Ads Cost Calculator - Grow FB & IG Campaign Spend (US/CA/UK/AU) - High Volume</a></li>
+  <li><a href="https://wholsale9.com/blog/meta-ads-retargeting-cost-calculator-fb--ig-remarketing-us-uk-de-ca--warm-audiences" target="_blank">Meta Ads Retargeting Cost Calculator - FB & IG Remarketing (US/UK/DE/CA) - Warm Audiences</a></li>
+  <li><a href="https://wholsale9.com/blog/seasonal-meta-ads-cost-planning-calculator-fb--ig-spikes-us-uk-au-fr--peak-campaigns" target="_blank">Seasonal Meta Ads Cost Planning Calculator - FB & IG Spikes (US/UK/AU/FR) - Peak Campaigns</a></li>
+</ul>
